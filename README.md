@@ -6,6 +6,8 @@
 - Project Scope: End-to-end binary medical image classification pipeline (`NORMAL` vs. `PNEUMONIA`) using PyTorch and transfer learning with `DenseNet121`, class-imbalance handling via `pos_weight`, held-out test set evaluation, and Grad-CAM visual interpretability.
 
 ## Project Structure
+
+```text
 chest-xray-classifier/
 ├── src/
 │   ├── inspect_data.py
@@ -18,6 +20,7 @@ chest-xray-classifier/
 │   ├── confusion_matrix.png
 │   └── gradcam_samples.png
 └── README.md
+```
 
 ## Dataset & Preprocessing
 
